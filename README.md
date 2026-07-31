@@ -144,7 +144,10 @@ Expected output:
   Tests:    10 passed (43 assertions)
 ```
 
----
+## 📬 Contact & Connect
+- **LinkedIn**: [amjad-awad-allah](https://www.linkedin.com/in/amjad-awad-allah)
+- **Email**: [amjad.awadallah93@gmail.com](mailto:amjad.awadallah93@gmail.com)
+- **GitHub**: [@amjad-awad-allah](https://github.com/amjad-awad-allah)
 
 ## 📄 License
 
