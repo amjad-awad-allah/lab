@@ -544,7 +544,7 @@
                 labels: labels,
                 datasets: [
                     {
-                        label: 'Line C (Control)',
+                        label: 'Line C',
                         data: cData,
                         borderColor: '#3b82f6',
                         backgroundColor: 'rgba(59, 130, 246, 0.1)',
